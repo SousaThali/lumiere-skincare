@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sacola | LUMIÈRE SKINCARE</title><meta name="description" content="LUMIÈRE SKINCARE: skincare, corpo e cabelo. Projeto demonstrativo de portfólio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/carrinho.css"></head><body data-page="carrinho"><a class="skip" href="#main">Pular para o conteúdo</a><header id="site-header"></header>
+<main id="main" class="wrap"><h1>Sua sacola</h1>
+<div class="cart-layout"><div id="items"></div>
+ <aside id="summary" class="summary"><h2>Resumo</h2><p><span>Subtotal</span><span id="subtotal"></span></p><p><span>Frete</span><span>Demonstrativo</span></p><p class="total"><span>Total</span><span id="total"></span></p>
+ <button class="btn" id="finish">Finalizar pedido</button><a class="btn btn-ghost" href="produtos.html">Continuar comprando</a></aside></div>
+<section id="rastreamento" class="track"><h2>Rastrear pedido</h2><p class="muted">Simulação para fins demonstrativos. Códigos de teste: LUM1001 a LUM1005.</p>
+ <form id="track-form" class="news"><label class="sr" for="code">Código do pedido</label><input id="code" name="code" placeholder="Ex.: LUM1003" required><button class="btn">Rastrear</button></form><div id="track-out" aria-live="polite"></div></section></main>
+<dialog id="checkout" class="modal"><form method="dialog"><button class="icon-btn close" aria-label="Fechar">✕</button></form>
+ <h2>Finalizar pedido</h2><p class="muted">Etapa demonstrativa. Nenhum pagamento real é feito.</p>
+ <form id="checkout-form" class="form" novalidate>
+ <label>Nome<input name="nome" autocomplete="name"><span class="err"></span></label>
+ <label>E-mail<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
+ <label>CEP<input name="cep" inputmode="numeric" autocomplete="postal-code"><span class="err"></span></label>
+ <label>Endereço<input name="endereco" autocomplete="address-line1"><span class="err"></span></label>
+ <label>Número<input name="numero"><span class="err"></span></label>
+ <label>Cidade<input name="cidade" autocomplete="address-level2"><span class="err"></span></label>
+ <label>Estado<input name="estado" maxlength="2" autocomplete="address-level1"><span class="err"></span></label>
+ <button class="btn">Confirmar pedido</button></form><div id="order-done" hidden></div></dialog>
+<footer id="site-footer"></footer><script src="js/main.js"></script><script src="js/carrinho.js"></script></body></html>
